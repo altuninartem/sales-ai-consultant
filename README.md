@@ -60,7 +60,7 @@
   - CRM (через Zapier/Make),
   - любые внешние вебхуки.
 
-Схемы интеграций см. в `docs/architecture.md`.
+Схемы интеграций см. в `/[architecture.md`](https://github.com/altuninartem/sales-ai-consultant/blob/main/architecture.md).
 
 ---
 
